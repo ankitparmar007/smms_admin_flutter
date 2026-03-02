@@ -1,7 +1,6 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import '../../../common/constants/app_strings_constants.dart';
 import '../../../common/constants/image_path_constants.dart';
@@ -9,7 +8,6 @@ import '../../../common/theme/app_colors.dart';
 import '../../../common/theme/app_font_size.dart';
 import '../../../common/theme/app_geometry.dart';
 import '../../../common/utils/bottom_sheet/custom_bottom_sheet.dart';
-import '../../../common/utils/share_anything.dart';
 import '../../../common/widgets/custom_body_with_background.dart';
 import '../../../common/widgets/custom_sized_boxes.dart';
 import '../../../common/widgets/custom_text_widgets.dart';
@@ -65,94 +63,12 @@ class CustomDrawer extends ConsumerWidget {
               ),
             ),
 
-            const SBH20(),
+            const SBH10(),
             Expanded(
               child: ListView(
                 physics: const BouncingScrollPhysics(),
                 padding: AppEdgeInsets.h10,
                 children: [
-                  CustomListTile(
-                    iconPath: SVGImages.addFamilyIcon,
-                    onTap: () {
-                      // ref.read(redirectScreenUtil.notifier).familyPage();
-                    },
-                    title: AppStrings.addFamilyMembers,
-                  ),
-                  const SBH10(),
-                  CustomListTile(
-                    iconPath: SVGImages.help,
-                    onTap: () {
-                      // ref.read(redirectScreenUtil.notifier).helpView();
-                    },
-                    title: AppStrings.help,
-                  ),
-                  const SBH10(),
-                  CustomListTile(
-                    iconPath: SVGImages.whatsAppIcon,
-                    onTap: () {
-                      launchUrl(
-                        Uri.parse(AppStrings.kWhatsAppUrl),
-                        mode: LaunchMode.externalApplication,
-                      );
-                    },
-                    title: AppStrings.whatsapp,
-                  ),
-                  const SBH10(),
-                  CustomListTile(
-                    iconPath: SVGImages.instagramIcon,
-                    onTap: () {
-                      launchUrl(
-                        Uri.parse(AppStrings.kAppInstagramUrl),
-                        mode: LaunchMode.externalApplication,
-                      );
-                    },
-                    title: AppStrings.instagram,
-                  ),
-                  const SBH10(),
-
-                  CustomListTile(
-                    iconPath: SVGImages.facebookIcon,
-                    onTap: () {
-                      launchUrl(
-                        Uri.parse(AppStrings.kAppFacebookUrl),
-                        mode: LaunchMode.externalApplication,
-                      );
-                    },
-                    title: AppStrings.facebook,
-                  ),
-                  const SBH10(),
-                  CustomListTile(
-                    iconPath: SVGImages.youtubeIcon,
-                    onTap: () {
-                      launchUrl(
-                        Uri.parse(AppStrings.kAppYoutubeUrl),
-                        mode: LaunchMode.externalApplication,
-                      );
-                    },
-                    title: AppStrings.youtube,
-                  ),
-                  const SBH10(),
-
-                  CustomListTile(
-                    iconPath: SVGImages.shareIcon,
-                    onTap: () {
-                      ShareAnything.share(message: AppStrings.kAppShareMessage);
-                    },
-                    title: AppStrings.shareApp,
-                  ),
-                  const SBH10(),
-                  CustomListTile(
-                    iconPath: SVGImages.rateUsIcon,
-                    onTap: () {
-                      launchUrl(
-                        Uri.parse(AppStrings.kAppPlayStoreUrl),
-                        mode: LaunchMode.externalApplication,
-                      );
-                    },
-                    title: AppStrings.rateUs,
-                  ),
-                  const SBH10(),
-
                   CustomListTile(
                     iconPath: SVGImages.logoutIcon,
                     onTap: () {
@@ -161,14 +77,15 @@ class CustomDrawer extends ConsumerWidget {
                         iconPath: SVGImages.logoutIcon,
                         confirmBtnBgColor: AppColors.red,
                         message: AppStrings.logoutConfirmation,
-                        onConfirm: () {
-                          AuthService.signOut();
+                        onConfirm: () async {
+                          await AuthService.signOut();
                           CustomBottomSheet.closeSheet();
                         },
                       );
                     },
                     title: AppStrings.logout,
                   ),
+
                 ],
               ),
             ),

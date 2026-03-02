@@ -9,7 +9,7 @@ import '../../../common/theme/app_geometry.dart';
 import '../../../common/widgets/custom_card.dart';
 import '../../../common/widgets/custom_text_widgets.dart';
 import '../../../common/widgets/images/custom_network_image.dart';
-import '../models/census_family_list_response_model.dart';
+import '../models/census_family_member_response_model.dart';
 
 class CensusMemberCard extends ConsumerWidget {
   const CensusMemberCard({super.key, required this.member});

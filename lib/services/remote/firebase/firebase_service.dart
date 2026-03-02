@@ -76,7 +76,6 @@ class AuthService {
 
   static Future<void> signOut() async {
     await _firebaseAuth.signOut();
-
     if (CurrentPlatform.type != PlatFormType.web) {
       await _googleSignIn.signOut();
     }

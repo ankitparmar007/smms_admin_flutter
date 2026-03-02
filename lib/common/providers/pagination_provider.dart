@@ -119,17 +119,17 @@ class PaginationProvider<T> extends Notifier<PaginationState<T>> {
   Future<void> readFirstPage({Map<String, dynamic>? queryParameters}) async {
     state = const PaginationLoadingState();
 
-    Map<String, dynamic> queryParas = {
+    Map<String, dynamic> queryParams = {
       'page': state.page,
       'limit': state.limit,
     };
     if (queryParameters != null) {
-      queryParas.addAll(queryParameters);
+      queryParams.addAll(queryParameters);
     }
 
     final res = await ref
         .read(apiClient)
-        .get(endpoint, queryParams: queryParas);
+        .get(endpoint, queryParams: queryParams);
 
     res.fold((l) => state = PaginationErrorState(l), (r) {
       final data = PaginationResponseModel.fromJson(r).data;

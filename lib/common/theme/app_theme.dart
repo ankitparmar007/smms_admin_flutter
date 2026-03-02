@@ -57,10 +57,10 @@ class AppTheme {
       TabBarThemeData(
         indicator: BoxDecoration(
           color: color,
-          borderRadius: AppBorderRadius.a10,
+          borderRadius: AppBorderRadius.a20,
         ),
+        splashBorderRadius:AppBorderRadius.a20 ,
         indicatorSize: TabBarIndicatorSize.tab,
-        tabAlignment: TabAlignment.start,
         dividerHeight: 0,
         labelStyle: w600(fontSize: AppSize.s14, color: AppColors.white),
         unselectedLabelStyle: w600(
@@ -223,7 +223,7 @@ class AppTheme {
     radioTheme: _radioThemeData(),
     scaffoldBackgroundColor: AppColors.lightOrange,
     sliderTheme: _sliderThemeData(),
-    tabBarTheme: _tabBarTheme(color: AppColors.white),
+    tabBarTheme: _tabBarTheme(color: AppColors.kAppColor),
     textButtonTheme: _textButtonThemeData(),
     textSelectionTheme: _textSelectionThemeData(),
     buttonTheme: const ButtonThemeData(textTheme: ButtonTextTheme.primary),

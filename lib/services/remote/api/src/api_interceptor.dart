@@ -13,7 +13,7 @@ class ApiInterceptor extends Interceptor {
   @override
   void onRequest(options, handler) async {
     final token = await AuthService.getIdToken;
-
+    // log('firebase_token $token ###');
     if (token != null) {
       Map<String, String> headers = {'Authorization': 'Bearer $token'};
       options.headers.addAll(headers);

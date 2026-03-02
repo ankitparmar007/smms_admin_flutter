@@ -20,7 +20,7 @@ class CustomSearchBar extends StatelessWidget {
   Widget build(BuildContext context) {
     return CustomTextFormField(
       controller: textEditingController,
-      autofocus: true,
+      // autofocus: true,
       style: const TextStyle(color: AppColors.kAppColor, fontSize: 14),
       inputFormatters: [FilteringTextInputFormatter.allow(RegExp('[a-zA-Z]'))],
       maxLength: 40,
