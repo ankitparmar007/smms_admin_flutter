@@ -1,0 +1,130 @@
+{
+  "project_info": {
+    "project_number": "247196743392",
+    "project_id": "smms-kukma",
+    "storage_bucket": "smms-kukma.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:247196743392:android:6db2d467988e5a012f8285",
+        "android_client_info": {
+          "package_name": "com.ankitparmar.smms_kukma"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "247196743392-b7nhnj37o5m8tj3nuoss91rshlc7fuc4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ankitparmar.smms_kukma",
+            "certificate_hash": "4b8c0015b1b23ea6b42eb6723e0350d1f4039f6e"
+          }
+        },
+        {
+          "client_id": "247196743392-ldcah28o5n7jfmet2asu9miqepqssqcd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ankitparmar.smms_kukma",
+            "certificate_hash": "b2c337dcdbc2148bf42b743955aa44e68c39195a"
+          }
+        },
+        {
+          "client_id": "247196743392-lnjjt8vkvr64291ridqav7alestvs8fm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ankitparmar.smms_kukma",
+            "certificate_hash": "b96321c338109ca7be5cf4f18e48311a92ad5f4c"
+          }
+        },
+        {
+          "client_id": "247196743392-m02b0o0pigkje1de3e4n1ofq56iig2uo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ankitparmar.smms_kukma",
+            "certificate_hash": "e2358d479eea7bac1957181f6e0d89f747f31660"
+          }
+        },
+        {
+          "client_id": "247196743392-vvn4ihsejqa3qoechr7123g8sqipl6ld.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ankitparmar.smms_kukma",
+            "certificate_hash": "7cedfd5b432649604a60228781a19a2a99f5e016"
+          }
+        },
+        {
+          "client_id": "247196743392-0fqvtbplq20u6qio598jhorg8n13biql.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBSawsSr6Fy2f0DYBpaHbDYiOkNBV10LI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "247196743392-0fqvtbplq20u6qio598jhorg8n13biql.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "247196743392-thl0d75u58d5c4kellf32qjeh4703827.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ankitparmar.smmsKukmaAdmin"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:247196743392:android:ed42c37d3d3afbf82f8285",
+        "android_client_info": {
+          "package_name": "com.ankitparmar.smms_kukma_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "247196743392-shrgvbv3mrfhjuuuciahndhi1bsq2e9o.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ankitparmar.smms_kukma_admin",
+            "certificate_hash": "e2358d479eea7bac1957181f6e0d89f747f31660"
+          }
+        },
+        {
+          "client_id": "247196743392-0fqvtbplq20u6qio598jhorg8n13biql.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBSawsSr6Fy2f0DYBpaHbDYiOkNBV10LI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "247196743392-0fqvtbplq20u6qio598jhorg8n13biql.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "247196743392-thl0d75u58d5c4kellf32qjeh4703827.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ankitparmar.smmsKukmaAdmin"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
